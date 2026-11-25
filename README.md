@@ -4,10 +4,8 @@
 > 비건 화장품 구매 · YOLO 공병 인식 · 포인트/등급 적립 · LLM 반납 어시스턴트.
 
 [![CI](https://github.com/SkyWith628/oblige/actions/workflows/ci.yml/badge.svg)](https://github.com/SkyWith628/oblige/actions/workflows/ci.yml)
-📅 2026.05 ~ (진행 중) · 모노레포 (web + api + ai + db + ios)
+📅 2026.05 ~ 2026.06 · 모노레포 (web + api + ai + db + ios)
 
-<!-- TODO: 데모 GIF/스크린샷 — "사진 업로드 → YOLO 공병 인식 → 포인트 지급" 추론 결과 화면을 맨 위에 배치 -->
-<!-- 와이어프레임 참고: _mockup/OBLIGE-wireframe.png -->
 
 ---
 

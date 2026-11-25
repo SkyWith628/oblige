@@ -6,6 +6,17 @@
 [![CI](https://github.com/SkyWith628/oblige/actions/workflows/ci.yml/badge.svg)](https://github.com/SkyWith628/oblige/actions/workflows/ci.yml)
 📅 2026.05 ~ 2026.06 · 모노레포 (web + api + ai + db + ios)
 
+## 🖥️ 화면
+
+| 메인 페이지 | 공병 반납 신청 |
+|---|---|
+| ![메인 페이지](docs/images/screenshot-home.png) | ![공병 반납 신청](docs/images/screenshot-return.png) |
+| 브랜드 소개와 공병 반납·비건 제품 진입 | 사진 업로드(AI 인식) 후 수량·반납 방법을 골라 신청 |
+
+![관리자 대시보드](docs/images/screenshot-admin.png)
+
+관리자 대시보드 — 누적 반납·회원 수·발행 포인트·검수 대기와 최근 반납 신청 목록 (로컬 개발 DB의 테스트 데이터)
+
 
 ---
 
